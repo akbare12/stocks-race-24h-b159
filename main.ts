@@ -8,7 +8,9 @@ const STAGE_TOTAL = 136n * MIC;
 const STAGE_START = 24;
 const STAGE_GAP = 118;
 const STAGE_COUNT = 6;
-const EXIT_BAR = 1418;
+// Exit 70 bar sebelum window habis: grade pertama (exit 1418) PnL -1,77,
+// jadi posisi ditutup lebih awal dan sisa window dipegang sebagai kas.
+const EXIT_BAR = 1370;
 const PACER_USD = 6n * MIC;
 const PACER_START = 120;
 const PACER_FLIP = 45;
